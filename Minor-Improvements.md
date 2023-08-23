@@ -17,3 +17,8 @@
 ## **Char Marker Arrow Color**   
 
 ![image](https://github.com/yuksel-kadir/re3/assets/49368530/a7a42272-65fe-44bf-a221-a211183721b8)
+
+## **Mission Passed Text Color**   
+
+![image](https://github.com/yuksel-kadir/re3/assets/49368530/dce3abf1-7bb5-4bc4-81f9-cf8a6423a93e)
+
