@@ -4,3 +4,4 @@
 * Aiming system is from Vice City.
 * Vehicle shadows are not rendered correctly.
 * There is no sound played when the player crashes into another vehicle.
+* In "Home Sweet Home" mission when the player enters the safehouse the help messages are not rendered.
