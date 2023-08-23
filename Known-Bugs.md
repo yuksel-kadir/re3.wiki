@@ -2,4 +2,5 @@
 * Game crashes when punching npcs.
 * Wrong sound playing for some cars while parking reverse.
 * Aiming system is from Vice City.
-* Car shadows are not rendered correctly.
+* Vehicle shadows are not rendered correctly.
+* There is no sound played when the player crashes into another vehicle.
