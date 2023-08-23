@@ -1,0 +1,19 @@
+## **Stats Menu Font Color**   
+
+![image](https://github.com/yuksel-kadir/re3/assets/49368530/866f509e-318a-4f09-a6ed-e8edbfabed74)  </br>
+
+## **Max FPS Setting in Ini File**   
+
+![image](https://github.com/yuksel-kadir/re3/assets/49368530/2c935607-0bea-4765-b8f3-ce3a26fb9c70)  </br>
+
+## **Mission Objective Blip Color On Radar**   
+
+![image](https://github.com/yuksel-kadir/re3/assets/49368530/b0e23465-3ad4-4ee5-b77d-014eca59b66c)  </br>
+
+## **Car Marker Arrow Color**   
+
+![image](https://github.com/yuksel-kadir/re3/assets/49368530/ec050e67-6565-4e05-b6bb-e52335991e1c)
+
+## **Char Marker Arrow Color**   
+
+![image](https://github.com/yuksel-kadir/re3/assets/49368530/a7a42272-65fe-44bf-a221-a211183721b8)
