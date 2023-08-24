@@ -2,6 +2,6 @@
 * Game crashes when punching npcs.
 * Wrong sound playing for some cars while parking reverse.
 * Aiming system is from Vice City.
-* Vehicle shadows are not rendered correctly.
-* There is no sound played when the player crashes into another vehicle.
-* In "Home Sweet Home" mission when the player enters the safehouse the help messages are not rendered.
+* Vehicle shadows are not rendered correctly (maybe because of hd textures?).
+* No sound is played when the player crashes into another vehicle.
+* In "Home Sweet Home" mission when the player enters the safehouse the help messages are not displayed.
