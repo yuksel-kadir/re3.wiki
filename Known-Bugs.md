@@ -7,6 +7,7 @@
 * No sound is played when the player crashes into another vehicle.
 * In "Home Sweet Home" mission when the player enters the safehouse the help messages are not displayed.
 * Wrong audio is played when a female pedestrian dies.
+* Phone is not rendered while the player using it.
 
 ### UI/UX
 * Wrong object marker arrow color (still pink).
