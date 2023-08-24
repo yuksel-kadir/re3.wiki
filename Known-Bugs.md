@@ -8,9 +8,10 @@
 * In "Home Sweet Home" mission when the player enters the safehouse the help messages are not displayed.
 * Wrong audio is played when a female pedestrian dies.
 * Phone is not rendered while the player using it.
+* ~~LCFR station is missing.~~
 
 ### UI/UX
-* Wrong object marker arrow color (still pink).
+* ~~Wrong object marker arrow color (still pink)~~
 
 ### Wrong Text Styles (still VC Style)
 * ~~"Mission Failed"~~
