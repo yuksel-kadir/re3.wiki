@@ -5,3 +5,4 @@
 * Vehicle shadows are not rendered correctly (maybe because of hd textures?).
 * No sound is played when the player crashes into another vehicle.
 * In "Home Sweet Home" mission when the player enters the safehouse the help messages are not displayed.
+* "Rampage Passed" text's text style is wrong.
