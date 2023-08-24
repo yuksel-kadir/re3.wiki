@@ -16,7 +16,12 @@
 
 ## **Char Marker Arrow Color**   
 
-![image](https://github.com/yuksel-kadir/re3/assets/49368530/a7a42272-65fe-44bf-a221-a211183721b8)
+![image](https://github.com/yuksel-kadir/re3/assets/49368530/a7a42272-65fe-44bf-a221-a211183721b8)   
+
+## **Object Marker Arrow Color**   
+
+![image](https://github.com/yuksel-kadir/re3/assets/49368530/30f94198-8111-4246-be1d-3989cd80eb35)
+
 
 ## **Mission Passed Text Color**   
 
@@ -25,4 +30,12 @@
 ## **Liberty City Free Radio**   
 
 ![image](https://github.com/yuksel-kadir/re3/assets/49368530/65aa00bb-d768-45ad-86d1-ec30c7ae0380)
+
+## **Busted!**   
+
+![image](https://github.com/yuksel-kadir/re3/assets/49368530/8b61aaa2-84a5-448a-b75f-04603f9b4186)
+
+## **Wasted!**   
+
+![image](https://github.com/yuksel-kadir/re3/assets/49368530/36a8c57b-11cd-4b6c-8eb1-a9781573cc67)
 
