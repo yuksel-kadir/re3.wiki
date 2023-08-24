@@ -1,3 +1,4 @@
+### Gameplay
 * Radio scroll not working perfectly. You have to scroll twice to turn the radio off.
 * Game crashes when punching npcs.
 * Wrong sound playing for some cars while parking reverse.
@@ -6,6 +7,8 @@
 * No sound is played when the player crashes into another vehicle.
 * In "Home Sweet Home" mission when the player enters the safehouse the help messages are not displayed.
 * Wrong audio is played when a female pedestrian dies.
+
+### UI/UX
 * Wrong object marker arrow color (still pink).
 
 ### Wrong Text Styles (still VC Style)
