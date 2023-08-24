@@ -12,3 +12,4 @@
 * "Mission Failed" 
 * "Busted"
 * "Rampage Passed"
+* Mission reward text (e.g. $1500)
