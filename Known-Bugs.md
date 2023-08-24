@@ -13,7 +13,7 @@
 * Wrong object marker arrow color (still pink).
 
 ### Wrong Text Styles (still VC Style)
-* "Mission Failed" 
-* "Busted"
+* ~~"Mission Failed"~~
+* ~~"Busted"~~
 * "Rampage Passed"
-* Mission reward text (e.g. $1500)
+* ~~Mission reward text (e.g. $1500)~~
