@@ -6,6 +6,7 @@
 * No sound is played when the player crashes into another vehicle.
 * In "Home Sweet Home" mission when the player enters the safehouse the help messages are not displayed.
 * Wrong audio is played when a female pedestrian dies.
+* Wrong object marker arrow color (still pink).
 
 ### Wrong Text Styles (still VC Style)
 * "Mission Failed" 
