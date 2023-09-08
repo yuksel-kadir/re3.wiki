@@ -31,11 +31,11 @@
 
 ![image](https://github.com/yuksel-kadir/re3/assets/49368530/65aa00bb-d768-45ad-86d1-ec30c7ae0380)
 
-## **Busted! Text Color**   
+## **Busted! Text Color and Position**   
 
 ![image](https://github.com/yuksel-kadir/re3/assets/49368530/8b61aaa2-84a5-448a-b75f-04603f9b4186)
 
-## **Wasted! Text Color**   
+## **Wasted! Text Color and Position**   
 
 ![image](https://github.com/yuksel-kadir/re3/assets/49368530/36a8c57b-11cd-4b6c-8eb1-a9781573cc67)
 
